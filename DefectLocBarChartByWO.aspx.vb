@@ -1,0 +1,142 @@
+Imports System.Drawing
+Imports System.Drawing.Imaging
+Partial Class DefectLocBarChartByWO
+    Inherits System.Web.UI.Page
+
+    Protected Sub Page_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
+
+        Dim ProcessID As Integer = Request.QueryString("ProcessID")
+        Dim WO As String = Request.QueryString("WO")
+
+        'Dim WO As String = Request.QueryString("WO")
+        'Dim ProcessID As Integer = CType(Request.QueryString("ProcessID"), Integer)
+
+        Dim m_dsFLC As System.Data.DataSet
+
+        Dim arrValues As New ArrayList
+        Dim arrValueNames As New ArrayList
+        Dim i As Integer
+
+        m_dsFLC = RPT.GetTOp10DefectlocByWoProcessBarChart(WO, ProcessID)
+
+
+        If m_dsFLC.Tables(0).Rows.Count <> 0 Then
+            If m_dsFLC.Tables(0).Rows.Count > 10 Then
+                For i = 0 To 9
+                    arrValues.Add(m_dsFLC.Tables(0).Rows(i)("FLC"))
+                    arrValueNames.Add(m_dsFLC.Tables(0).Rows(i)("DefectLoc"))
+                Next
+            Else
+                For i = 0 To m_dsFLC.Tables(0).Rows.Count - 1
+                    arrValues.Add(m_dsFLC.Tables(0).Rows(i)("FLC"))
+                    arrValueNames.Add(m_dsFLC.Tables(0).Rows(i)("DefectLoc"))
+                Next
+            End If
+        Else
+            arrValues.Add(1)
+            arrValueNames.Add("nothing")
+            DrawBarGraph("NOTHING.", arrValueNames, arrValues)
+        End If
+        DrawBarGraph("Defected Locations", arrValueNames, arrValues)
+    End Sub
+    ''''
+    Sub DrawBarGraph(ByVal strTitle As String, ByVal aX As ArrayList, ByVal aY As ArrayList)
+        Dim iMaxWidth As Integer = 685  ' image width
+        Dim iMaxHeight As Integer = 165   'image height
+
+        Dim NumberOfImageCols As Integer
+        NumberOfImageCols = aY.Count
+        Dim iColWidth As Integer = CType(((iMaxWidth - 190) / NumberOfImageCols) * 0.5, Integer)
+        If iColWidth > 50 Then
+            iColWidth = 50
+        End If
+
+        Dim iColSpace As Integer = CType(((iMaxWidth - 190) / NumberOfImageCols) * 0.5, Integer)
+        Const iHeightSpace As Integer = 50 'space between original and the chart
+        Const iXLegendSpace As Integer = 10
+        '   Const iTitleSpace As Integer = 5
+        '   Dim iMaxWidth As Integer = (iColWidth + iColSpace) * aX.Count + iColSpace, _
+        Dim iMaxColHeight As Integer = 0
+        Dim iTotalHeight As Integer = iMaxHeight + 5 'iXLegendSpace ' + iTitleSpace
+
+        Dim objBitmap As Bitmap = New Bitmap(iMaxWidth, iTotalHeight)
+        Dim objGraphics As Graphics = Graphics.FromImage(objBitmap)
+        objGraphics.Clear(Color.White)
+
+        ' find the maximum value
+        Dim iValue As Integer
+        For Each iValue In aY
+            If iValue > iMaxColHeight Then iMaxColHeight = iValue
+        Next
+
+        Dim iBarX As Integer = iColSpace, iCurrentHeight As Integer
+        Dim objBrush As SolidBrush = New SolidBrush(Color.FromArgb(70, 20, 20))
+        Dim fontLegend As Font = New Font("Arial", 9, FontStyle.Bold), _
+         fontValues As Font = New Font("Arial", 9, FontStyle.Bold), _
+         fontTitle As Font = New Font("Arial", 11)
+
+        ' loop through and draw each bar
+        Dim iLoop As Integer
+        For iLoop = 0 To aX.Count - 1
+            iCurrentHeight = ((Convert.ToDouble(aY(iLoop)) / Convert.ToDouble(iMaxColHeight)) * Convert.ToDouble(iMaxHeight - iHeightSpace))
+            objGraphics.FillRectangle(New SolidBrush(GetColor(iLoop)), iBarX, iMaxHeight - iCurrentHeight, iColWidth, iCurrentHeight)
+            objGraphics.FillRectangle(New SolidBrush(GetColor(iLoop)), iMaxWidth - 155, iTotalHeight - 15 - iLoop * 12, 10, 10)  'LEGEND MARKER
+            objGraphics.DrawString(aX(iLoop), fontLegend, objBrush, iMaxWidth - 135, iTotalHeight - 15 - 2 - iLoop * 12) 'LEGEND DESCRIPTION
+            objGraphics.DrawString(aY(iLoop), fontValues, objBrush, iBarX, iMaxHeight - iCurrentHeight - 15)
+            iBarX += (iColSpace + iColWidth)
+        Next
+
+
+        objGraphics.DrawString(strTitle, fontTitle, objBrush, (iMaxWidth / 2) - strTitle.Length * 6, iXLegendSpace)
+        ' objGraphics.DrawString(strTitle, fontTitle, objBrush, (iMaxWidth / 2) - strTitle.Length * 6, iXLegendSpace)
+
+        ' objGraphics.DrawString(strTitle, fontTitle, objBrush, (iMaxWidth / 2) - strTitle.Length * 6, iMaxHeight + iXLegendSpace)
+        '  objBitmap.Save("C:\inetpub\wwwroot\graph.gif", ImageFormat.Gif)
+        If strTitle = "NOTHING." Then
+            objGraphics.Clear(Color.White)
+        End If
+
+        Response.ContentType = "image/Gif"
+        objBitmap.Save(Response.OutputStream, ImageFormat.Gif)
+        objGraphics.Dispose()
+        objBitmap.Dispose()
+
+
+    End Sub
+
+    Private Function GetColor(ByVal itemIndex As Integer) As Color
+        Dim objColor As Color
+        Select Case itemIndex
+            Case 0
+                objColor = System.Drawing.Color.Blue
+            Case 1
+                objColor = System.Drawing.Color.Red
+            Case 2
+                objColor = System.Drawing.Color.Yellow
+            Case 3
+                objColor = System.Drawing.Color.Purple
+            Case 4
+                objColor = System.Drawing.Color.Orange
+            Case 5
+                objColor = System.Drawing.Color.Brown
+            Case 6
+                objColor = System.Drawing.Color.Gray
+            Case 7
+                objColor = System.Drawing.Color.Maroon
+            Case 8
+                objColor = System.Drawing.Color.Coral
+            Case 9
+                objColor = System.Drawing.Color.Green
+            Case 10
+                objColor = System.Drawing.Color.Gold
+            Case 11
+                objColor = System.Drawing.Color.Crimson
+            Case 12
+                objColor = System.Drawing.Color.Olive
+            Case Else
+                objColor = System.Drawing.Color.Black
+        End Select
+        Return objColor
+    End Function
+
+End Class

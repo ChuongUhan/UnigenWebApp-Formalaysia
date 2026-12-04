@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <appSettings>
+
+    <add key="LabelConvert" value="0"></add>
+    <add key="PrintLabel" value="0"></add>
+    <add key="SNMACupload" value="0"></add>
+    <add key="MakeupJson" value="0"></add>
+    <add key="PackLabel" value="0"></add>
+    <add key="Version" value="0"></add>
+
+
+    <add key="MyMailServer" value="smtp.gmail.com"/>
+    <add key="MyMailServerPort" value="587"/>
+    <add key="MailList" value="jalagon@unigen.com;mhasic@unigen.com;sahmed@unigen.com;mark.pham@unigen.com;viet.nguyen@unigen.com"/>
+    
+    
+    <add key="bccMailList" value="ppan@unigen.com"/>
+    <add key="QACheckingMailList" value="mark.pham@unigen.com"/>
+    <add key="INFilePath" value="IN\"/>
+    <add key="OUTFilePath" value="OUT\"/>
+    <add key="ErrorPath" value="OUT\ERROR\"/>
+    <add key="REMOTEPATH" value="/purestor/Bagger/Hanoi/Component_Traceability/"/>
+                               
+    <add key="SFTPREMOTEPATH" value="/purestor/Bagger/Hanio/Component_Traceability/"/>
+    <add key="WILLUPLOADSFTP" value="0"/>
+
+  </appSettings>
+</configuration>

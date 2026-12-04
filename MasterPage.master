@@ -1,0 +1,66 @@
+<%@ Master Language="VB" CodeFile="MasterPage.master.vb" Inherits="MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>Master Page</title>
+</head>
+<body style="text-align: center; background-image: url(Image/bg_blue_2.gif);">
+    <form id="form1" runat="server">
+   <div >
+        <table border="0" cellpadding="0" cellspacing="0" style="width: 65%; height: 30%; border-top-width: thin; border-left-width: thin; border-left-color: #cc99cc; border-bottom-width: thin; border-bottom-color: #cc99cc; border-top-color: #cc99cc; border-right-width: thin; border-right-color: #cc99cc;">
+            <tr >
+                <td colspan="2" align="center" style="height: 145px" valign="top">
+                            <div style="text-align:center">
+                        <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" />
+                      
+        <table border="0" cellpadding="0" cellspacing="0" style="width: 950px; height: 100px">
+            <tr>
+                <td style="height: 45px" >
+                    <img src="Image/about-unigen-usa.gif" style="width: 950px" /></td>
+            </tr>
+            <tr>
+                <td style="height: 23px">
+                <div style="text-align:left">
+                        <asp:Menu ID="Menu1" runat="server" BackColor="#FFFBD6" DataSourceID="SiteMapDataSource1"
+                            DynamicHorizontalOffset="2" DynamicTopSeparatorImageUrl="~/Image/MR_spacer[1].png"
+                            DynamicVerticalOffset="2" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#990000"
+                            MaximumDynamicDisplayLevels="2" Orientation="Horizontal" StaticDisplayLevels="3"
+                            StaticSubMenuIndent="10px">
+                            <StaticSelectedStyle BackColor="White" Font-Bold="True" Font-Italic="False" ForeColor="DarkOrchid" />
+                            <StaticMenuItemStyle Font-Size="Medium" HorizontalPadding="5px" VerticalPadding="2px" />
+                            <DynamicHoverStyle BackColor="#990000" ForeColor="MediumBlue" />
+                            <DynamicMenuStyle BackColor="#FFFBD6" />
+                            <DynamicSelectedStyle BackColor="#FFCC66" />
+                            <DynamicMenuItemStyle Font-Size="Medium" HorizontalPadding="5px" VerticalPadding="2px" />
+                            <StaticHoverStyle BackColor="#990000" ForeColor="Blue" />
+                        </asp:Menu>
+                        </div>
+                </td>
+            </tr>
+        </table>
+                    </div>
+                      
+                </td>
+            </tr>
+            <tr>
+                <td  align="left" style="width:20%; height: 773px;" valign="top" >
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+                <td style="height: 773px; width: 82%;" valign="top" >
+                   <asp:contentplaceholder id="ContentPlaceHolder1" runat="server">
+        </asp:contentplaceholder>
+     </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="height: 62px; font-weight: bold; font-size: 14px;"  >
+                    ©
+                    Copyright Unigen</td>
+            </tr>
+        </table w>
+    </div> 
+    </form>
+</body>
+</html>

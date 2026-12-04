@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "UnigenWebApp", "..\UnigenWebApp\", "{F412A509-32E4-4C59-B45A-87B535435AC2}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv2.0"
+		Debug.AspNetCompiler.VirtualPath = "/UnigenWebApp"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\WebSites\UnigenWebApp\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\UnigenWebApp\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/UnigenWebApp"
+		Release.AspNetCompiler.PhysicalPath = "..\..\WebSites\UnigenWebApp\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\UnigenWebApp\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "1214"
+		DefaultWebSiteLanguage = "Visual Basic"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|.NET = Debug|.NET
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F412A509-32E4-4C59-B45A-87B535435AC2}.Debug|.NET.ActiveCfg = Debug|.NET
+		{F412A509-32E4-4C59-B45A-87B535435AC2}.Debug|.NET.Build.0 = Debug|.NET
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2D040B5-7BE4-49C3-94D9-6B8FC21529AE}
+	EndGlobalSection
+EndGlobal

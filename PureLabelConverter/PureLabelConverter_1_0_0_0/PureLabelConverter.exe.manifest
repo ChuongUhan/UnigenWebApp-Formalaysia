@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asmv1:assemblyIdentity name="PureLabelConverter.exe" version="1.0.0.0" publicKeyToken="2d86aad11069b6f6" language="neutral" processorArchitecture="amd64" type="win32" />
+  <description asmv2:iconFile="images.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="PureLabelConverter" version="3.2.0.2" language="neutral" processorArchitecture="amd64" />
+    <commandLine file="PureLabelConverter.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="4" minorVersion="10" buildNumber="0" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="2.0.50727.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="ChilkatDotNet2.dll" size="12425728">
+      <assemblyIdentity name="ChilkatDotNet2" version="9.5.0.78" publicKeyToken="EB5FC1FC52EF09BD" language="neutral" processorArchitecture="amd64" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>GCxq8yawosW/9SK03nFEJXWQH/A=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Interop.BarTender.dll" size="151552">
+      <assemblyIdentity name="Interop.BarTender" version="10.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>jbIFmtqclU6fVDDNWFhRo7nO6s4=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Interop.Converters.dll" size="3072">
+      <assemblyIdentity name="Interop.Converters" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>XB/Mnch5PwuYHQjFV5owC8im/Hc=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Newtonsoft.Json.dll" size="497152">
+      <assemblyIdentity name="Newtonsoft.Json" version="6.0.0.0" publicKeyToken="30AD4FE6B2A6AEED" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>jrU05embopeyA3p+pg+wZOmsAuE=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="PureLabelConverter.exe" size="380928">
+      <assemblyIdentity name="PureLabelConverter" version="3.2.0.2" language="neutral" processorArchitecture="amd64" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>srSofYMybj5ZJA94DWTN0myWJto=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="images.ico" size="20918">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>i7VqLuECoyYpBHD6bCbvL7RGN5o=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="PureLabelConverter.exe.config" size="1131">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>kmJh6s5UI24ePehQk+DOT6yUX/A=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=UGHN\administrator" issuerKeyHash="0adb4d028ef8d0deffa053361c02f512bf5b6e30" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>sogHsAeQWDGt9FYpaXetBgMFNck=</DigestValue></Reference></SignedInfo><SignatureValue>SW40Vd0GbqZ/XNTx5tzkME01SkapWdU/ZkABPMBGCaSAWN6PoQBffdTaibmrkGqXxz37STMX2Jbhi7Gh085TGxrq/NDMC7xle08bZrpKCYlcw928D7csUT4m0CY/I1xld81VEYhscKb996QU9CDamd5AVcci970jbnRPWCAgiAI=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>4crBAA5rI6i3el3DcKdyfiBy1NfhzIaWB25KAAsqlu1+Xf9Va5NLDrahXb55q3e6R8RRs27TyGtIs8fddmHK0Up4cEK86kzOmXl4OK4vpWL+FCQNEvM8suwNofGl13LLi25h8CnimYWdVqeyuCOnWAyMUgV0M+V1xt9FT9WdtfE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="c935050306ad77692956f4ad31589007b00788b2" Description="" Url=""><as:assemblyIdentity name="PureLabelConverter.exe" version="1.0.0.0" publicKeyToken="2d86aad11069b6f6" language="neutral" processorArchitecture="amd64" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=UGHN\administrator</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>WtdjXE/8tPWNGjb7PEJmscwmrt0=</DigestValue></Reference></SignedInfo><SignatureValue>u/mGA231b5wK9gLNynpbJohB2SeSuoA1kF7sG1CFA/O5XcCw/ixMFZS4+J7tQDHsDJMvlKwmK5bWLPl0ZbQ9hjBhrbLIIX3cFOvxYIxD4Xcy/gt/8JuUmtBA14TM3WGm5nQbGn5pae0oHy0GBwsNNQFg8edOcHKTrlFPjceSz3A=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>4crBAA5rI6i3el3DcKdyfiBy1NfhzIaWB25KAAsqlu1+Xf9Va5NLDrahXb55q3e6R8RRs27TyGtIs8fddmHK0Up4cEK86kzOmXl4OK4vpWL+FCQNEvM8suwNofGl13LLi25h8CnimYWdVqeyuCOnWAyMUgV0M+V1xt9FT9WdtfE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB4TCCAUqgAwIBAgIQKwXOaYfvUZRO7ZXrR/pysTANBgkqhkiG9w0BAQUFADAvMS0wKwYDVQQDHiQAVQBHAEgATgBcAGEAZABtAGkAbgBpAHMAdAByAGEAdABvAHIwHhcNMjIwOTA2MDIyMDIxWhcNMjMwOTA2MDgyMDIxWjAvMS0wKwYDVQQDHiQAVQBHAEgATgBcAGEAZABtAGkAbgBpAHMAdAByAGEAdABvAHIwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAOHKwQAOayOot3pdw3Cncn4gctTX4cyGlgduSgALKpbtfl3/VWuTSw62oV2+eat3ukfEUbNu08hrSLPH3XZhytFKeHBCvOpMzpl5eDiuL6Vi/hQkDRLzPLLsDaHxpddyy4tuYfAp4pmFnVansrgjp1gMjFIFdDPldcbfRU/VnbXxAgMBAAEwDQYJKoZIhvcNAQEFBQADgYEAZoX2zbQvRx8UYrfwQaVyfwDsx0mfZG7Zy0x5/V0p34rNATivjka7icQd02ytID0DEloHzg81of7AOLNyQdzySF8fzaQfTqLfBz8kr/jlWOIEy6aOUS6GUzLNH2Y1JF+8aY/rIZMOeucEwSoeIOpu5J+z448ljyM6u5nwZ1Ut4kY=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

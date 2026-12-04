@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+	<siteMapNode url="" title="|"  description="S">
+	
+	<siteMapNode url="Default.aspx" title="Home"  description="Home">
+		<siteMapNode url="" title="|"  description="S">
+		</siteMapNode>
+		<siteMapNode url="" title="Data Entry"  description="Data Entry">
+				<siteMapNode url="" title="Non Serial Board Data Entry"  description="Non Serial Board Data Entry">
+					<siteMapNode url="QCUSerLogin.aspx?ID=QC" title="SMT QC"  description="SMT QC" />
+					<siteMapNode url="UserLogin.aspx?ID=Receiving" title="Receving QC"  description="Receiving Inspection" />
+					<siteMapNode url="QcUserLogin.aspx?ID=1st Article" title="First Article"  description="First Article" />
+					<siteMapNode url="QCUserLogin.aspx?ID=FQC" title="Final QC Sampling Inspection" description="Final QC" />
+					<siteMapNode url="QCUserLogin.aspx?ID=QA" title="Final QA"  description="Final QA" />
+					<siteMapNode url="TestingLogin.aspx?ID=Testing User"  title="FT/SPD/CTC Testing"  description="FT/SPD/CTC Testing" />
+					<siteMapNode url="QCUSerLogin.aspx?ID=Re Inspection" title="Re Inspection"  description="Re Inspection" />
+					<siteMapNode url="QCUSerLogin.aspx?ID=5DX" title="5DX Date Entry"  description="5DX Date Entry" />
+					<siteMapNode url="QCUSerLogin.aspx?ID=PTH QC" title="PTH QC Date Entry"  description="PTH QC Date Entry" />
+					<siteMapNode url="QCUSerLogin.aspx?ID=BoxBuild QC" title="BoxBuild QC Date Entry"  description="BoxBuild QC Date Entry" />
+				</siteMapNode>
+			<siteMapNode url="" title="Serial Board Data Entry"  description="Serial Board Data Entry">
+				<siteMapNode url="frmSerializedBoardDashBoard.aspx" title="Serialized Board Data Entry"  description="Serialized Board Data Entry" />
+				<siteMapNode url="SubRouteTransferlogin.aspx" title="Serialized Board Transaction"  description="Serialized Board Transaction" />
+				<!--<siteMapNode url="ScanPanelBarcodeComponentID.aspx" title="Scan PCB PanelBarcode with ComponentID"  description="Scan PBC PanelBarcode" /> -->
+			</siteMapNode>
+		</siteMapNode>
+		<siteMapNode url="" title="|"  description="S">
+		</siteMapNode>
+		<siteMapNode url="" title="Repair Center"  description="Repair Center">
+
+		
+
+			<siteMapNode url="FATransferLogin.aspx" title="Repair Center Receiving/Return"  description="Repair Center Receiving" />
+			<siteMapNode url="FARepairCenterBalance.aspx" title="Repair Center Balance"  description="Repair Center Balance" />
+
+				<siteMapNode url="" title="No SN Board"  description="Repair Center No SN Board">
+							<!--<siteMapNode url="FALabLogin.aspx?ID=FaReceiving" title="Repair Receiving"  description="Repair Receiving" /> -->
+							<siteMapNode url="FALabLogin.aspx?ID=FaDebug" title="Repair/Debug"  description="Repair/Debug" />
+							<siteMapNode url="RptFADebuglog.aspx" title="Repair/Debug log"  description="Repair/Debug log" />
+						</siteMapNode>
+						<siteMapNode url="" title="SN Board"  description="Repair Center SN Board">
+							<!--<	<siteMapNode url="FALabLogin.aspx?ID=SFaReceiving" title="Receiving Serialized Board for Repair/Debug"  description="Receiving Serialized Board for Repair/Debug" /> -->
+							<siteMapNode url="FALabLogin.aspx?ID=DebugSBaord"  title="Repair/Debug Serialized Board"  description="Repair/Debug Serialized Boar" />
+							<siteMapNode url="FALabLogin.aspx?ID=ReturnDebugSBaord" title="Update Repair/Debug Serialized Board Status"  description="Update Repair/Debug Serialized Board Status" />
+						</siteMapNode>
+				<siteMapNode url="SerialBoardDubugRptHome.aspx" title="Search Serial Board Debug Info" description="Search Serial Board Debug Info" />
+		
+			
+			</siteMapNode>
+		<siteMapNode url="" title="|"  description="S">
+		</siteMapNode>
+		<siteMapNode url="" title="Reports"  description="Reports">
+			<siteMapNode url="RPT1stArticle.aspx" title="First Article"   description="First Article" />
+			<siteMapNode url="DailyReptSelection.aspx" title="QC Daily Report"  description="QC Daily Report" />
+			<siteMapNode url="RptWeekSelection.aspx" title="QC Weekly Report"  description="QC Weekly Report" />
+			<siteMapNode url="RptMonthSelection.aspx" title="QC Monthly Report"  description="QC Monthly Report" />
+				<siteMapNode url="" title="Receiving  Rpt"  description="Reports">
+					<siteMapNode url="ReceivigInspectionRptSelection.aspx"  title="Receiving Inspection Rpt"  description="Receiving Inspection Rptr" />
+					<siteMapNode url="RptReceivingByPN.aspx"  title="Seach Receiving Inspection Rpt By PN"  description="Receiving Inspection Rpt" />
+          <siteMapNode url="http://172.22.1.52/ExternalSesion/P_Components_Waiting_ForIQA_Check"  title="Material list waiting for IQA inspection"  description="Material list waiting for IQA inspection" />
+				</siteMapNode>
+			<siteMapNode url="SelectSupplierRept.aspx" title="Supplier Report"  description="Supplier Report" />
+			<siteMapNode url="RptTesting.aspx" title="Testing Report" description="Testing Report" />
+			<siteMapNode url="RptFQALOG.aspx" title="Final QA/QC Sampling log" description="Final QA/QC Sampling log" />
+			<siteMapNode url="SerialBoardWIPSearch.aspx" title="Sn Board WIP" description="Sn Board WIP" />
+			<siteMapNode url="WipForNoneSN.aspx" title="Wip For None SN" description="Wip For None SN" />
+			<siteMapNode url="SNWipTracking.aspx" title="Wip Tracking For serialize products" description="Wip Tracking For serialize products" />
+      <siteMapNode url="YIELDMonitoring.aspx" title="Test Yield Monitoring" description="Test Yield Monitoring" />
+      <siteMapNode url="FirstPassYieldReport.aspx" title="First Pass Yield By Process" description="First Pass Yield By Process" />
+      <siteMapNode url="HistorySNFail.aspx" title="SN Fail History by TesterID" description="SN Fail History by TesterID" />
+      <siteMapNode url="FCTYieldStegodon.aspx" title="FCT Yield For Stegodon" description="FCT Yield For Stegodon" />
+      <siteMapNode url="HistorybySN.aspx" title="SN History" description="SN History" />
+      <siteMapNode url="DefectHistory.aspx" title="History Defect Detail" description="History Defect Detail" />
+      <siteMapNode url="TracebilitybySN.aspx" title="Full Treacibility By SN" description="Full Treacibility By SN" />
+      <siteMapNode url="Report_DebugRework.aspx" title="Sumarize Debug/Rework Report by Process" description="Debug/Rework Report by Process" />
+      <siteMapNode url="http://172.22.1.51:6868/triaoi" title="Yield Of AOI" description="Yield Of AOI" />
+      <siteMapNode url="HQSNWIPTracking.aspx" title="HQ-Wip Tracking For serialize products" description="HQ-Wip Tracking For serialize products" />
+      
+		</siteMapNode>
+		<siteMapNode url="" title="|"  description="S">
+		</siteMapNode>
+
+
+		<siteMapNode url="" title="Others"  description="Reports">
+			<siteMapNode url="EnterWO.aspx" title="Enter WO"  description="Enter WO" />
+			<siteMapNode url="ReprintTraveler.aspx" title="Reprint Traveler"  description="Reprint Traveler" />
+			<!--<siteMapNode url="ElephantBySO.aspx" title="Search SO# VS. SN"  description="Search SO# VS. SN" />-->
+			
+			<!--	<siteMapNode url="UPLMattachmentLookup.aspx" title="Search UPLM Attachmens"  description="Search UPLM Attachmens" /> 
+			
+			<siteMapNode url="Elephant.aspx" title="Elephant"  description="Elephant" />
+			<siteMapNode url="HDDHome.aspx"  title="HDD Erase Status"  description="HDD Erase Status" />
+			<siteMapNode url="ggBoxBuild.asmx"  title="ggBoxBuildWebService"  description="ggBoxBuildWebService" />
+         -->
+			
+		</siteMapNode>
+
+		<siteMapNode url="" title="|"  description="S">
+		</siteMapNode>
+
+		<siteMapNode url="" title="Admin"  description="Admin">
+			<siteMapNode url="Customer.aspx" title="Customer list"  description="Customer list" />
+			<siteMapNode url="TravelerSetup.aspx" title="New Traveler"  description="New Traveler" />
+			<siteMapNode url="LinkWOAssyRoute.aspx" title="Linek Wo With Traveler"  description="Linek WoTraveler" />
+			<siteMapNode url="NewSupplier.aspx" title="New Supplier"  description="New Supplier" />
+			<siteMapNode url="NewManufacturer.aspx"  title="New Manufacturer"  description="New Manufacturer" />
+			<siteMapNode url="OrderList.aspx" title="Order log"  description="Order log" />
+			<siteMapNode url="UserLogin.aspx?ID=EditUser" title="New User"  description="New User" />
+			<siteMapNode url="frmUpdateWo.aspx" title="Update Wo Qty"  description="Update Wo Qty" />
+			<siteMapNode url="SMTProfile.aspx"  title="Enter SMT Profile"  description="SMT Profile" />
+			<siteMapNode url="SMTProfileUpdate.aspx"  title="Update SMT Profile"  description="Update SMT Profile" />
+			<siteMapNode url="UploadReadSNFile.aspx"  title="Upload SN"  description="Upload SN" />
+			<siteMapNode url="SearchSNRange.aspx"  title="Search SN Range"  description="Search SN Range" />
+			<siteMapNode url="SearchNoShowSN.aspx"  title="Search No Show SN"  description="Search No Show SN" />
+				
+		</siteMapNode>
+		
+		<siteMapNode url="" title="|"  description="S">
+		</siteMapNode>
+
+    <siteMapNode url="" title="Plan Tracking"  description="Plan Tracking">
+    
+    
+	  	<siteMapNode url="TrackingWO.aspx" title="Hanio Plan Tracking"  description="Hanio Plan Tracking" />
+      
+      <siteMapNode url="Pure83lvlWIP.aspx" title="Purestroage 83 lvl WIP"  description="Purestroage 83 lvl WIP" />
+     
+
+    </siteMapNode>
+		
+	</siteMapNode>
+	</siteMapNode>
+	
+	
+	
+</siteMap>
